@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a focused product or documentation improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the concrete user or operational problem before proposing a solution.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround or alternatives
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Public repository scope
+      options:
+        - label: I understand that this repository does not contain the product source code.
+          required: true

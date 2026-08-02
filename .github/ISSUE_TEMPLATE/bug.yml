@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a reproducible installation, routing, CLI, or dashboard defect.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include API keys, `.env` contents, private prompts, responses, or unredacted logs.
+        Security vulnerabilities must use private vulnerability reporting instead.
+  - type: input
+    id: version
+    attributes:
+      label: Misceo version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Operating system, version, and CPU architecture.
+      placeholder: "macOS 15 arm64"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Node.js and npm versions
+      placeholder: "Node.js 24.x, npm 11.x"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client and version
+      placeholder: "Claude Code ..."
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the defect and its impact without private prompt content.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include exact commands and sanitized inputs.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitized diagnostics
+      description: Include `misceo doctor` output and relevant errors after removing secrets and private data.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I removed credentials, private URLs, prompts, responses, and personal data.
+          required: true
+        - label: I reproduced this with the latest published Misceo version.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

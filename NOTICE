@@ -1,0 +1,13 @@
+Misceo
+Copyright 2026 MaySudo and the Misceo authors
+
+The prebuilt software distributed as @misceo/cli is licensed under the
+Functional Source License, Version 1.1, ALv2 Future License
+(FSL-1.1-ALv2): free for any Permitted Purpose, including internal and
+production use, excluding Competing Uses.
+
+Each version additionally becomes available under the Apache License 2.0 two
+years after its release. See LICENSE for the complete terms.
+
+This public repository contains documentation and issue tracking for Misceo.
+It does not contain the product source code.

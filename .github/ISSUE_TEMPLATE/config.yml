@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/MaySudo/Misceo/security/advisories/new
+    about: Report vulnerabilities privately. Do not disclose them in a public issue.
+  - name: Support guide
+    url: https://github.com/MaySudo/Misceo/blob/main/SUPPORT.md
+    about: Read the required diagnostic and redaction guidance before filing.

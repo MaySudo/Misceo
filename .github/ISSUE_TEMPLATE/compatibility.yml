@@ -1,0 +1,72 @@
+name: Compatibility report
+description: Report a tested client, platform, or provider compatibility result.
+title: "[Compatibility]: "
+labels:
+  - compatibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Compatibility claims need exact versions and sanitized evidence.
+        Never attach credentials or raw private conversations.
+  - type: input
+    id: version
+    attributes:
+      label: Misceo version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client and version
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and architecture
+    validations:
+      required: true
+  - type: dropdown
+    id: backend_protocol
+    attributes:
+      label: Backend protocol
+      options:
+        - Anthropic Messages
+        - OpenAI-compatible Chat Completions
+        - Both
+        - Unknown
+    validations:
+      required: true
+  - type: checkboxes
+    id: capabilities
+    attributes:
+      label: Capabilities tested
+      options:
+        - label: Non-streaming messages
+        - label: Streaming messages
+        - label: Tool calls
+        - label: Session continuity
+        - label: Cross-model handoff
+        - label: Dashboard visibility
+  - type: textarea
+    id: setup
+    attributes:
+      label: Sanitized setup
+      description: Describe endpoint shapes, auth mode, and relevant settings without values that grant access.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and evidence
+    validations:
+      required: true
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Redaction
+      options:
+        - label: I removed credentials, private prompts, responses, and identifying data.
+          required: true
