@@ -15,8 +15,8 @@ client-facing Anthropic Messages API, and the configured provider endpoint.
 | Linux glibc | x64 | `@misceo/linux-x64-gnu` |
 | Windows | x64 | `@misceo/win32-x64` |
 
-Node.js and npm are required by the top-level launcher. Bun is embedded in the
-platform executable and does not need a separate installation.
+Node.js 18 or newer and npm are required by the top-level launcher. Bun is
+embedded in the platform executable and does not need a separate installation.
 
 Linux musl, Windows arm64, and other unlisted targets do not currently have a
 published platform package.

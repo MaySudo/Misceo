@@ -15,7 +15,8 @@
 | Linux glibc | x64 | `@misceo/linux-x64-gnu` |
 | Windows | x64 | `@misceo/win32-x64` |
 
-顶层 launcher 需要 Node.js 和 npm。Bun 已经嵌入平台可执行文件，不需要单独安装。
+顶层 launcher 需要 Node.js 18 或更高版本和 npm。Bun 已经嵌入平台可执行文件，
+不需要单独安装。
 
 Linux musl、Windows arm64 和其他未列出的目标暂时没有已发布平台包。
 

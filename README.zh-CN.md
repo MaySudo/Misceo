@@ -109,7 +109,7 @@ bootstrap、标题生成和可见请求不会被错误拆成不同会话。
 
 ## 运行要求
 
-- 使用 Node.js 和 npm 完成安装并运行 npm launcher。
+- 使用 Node.js 18 或更高版本和 npm 完成安装并运行 npm launcher。
 - 为启用的后端准备服务商凭据。
 - 不需要单独安装 Bun、Docker 或管理界面。
 

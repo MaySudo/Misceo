@@ -6,11 +6,20 @@ All notable public product and documentation changes are recorded here.
 
 ## Unreleased
 
+No public changes yet.
+
+## 0.1.1 - 2026-08-03
+
 - Expanded the public repository from a short installation page into a
   bilingual product and operations documentation set.
 - Clarified that the public repository does not contain product source code.
 - Added security, support, compatibility, privacy, routing, benchmark, and
   troubleshooting guidance.
+- Added `misceo init` and `misceo doctor` for first-run configuration checks.
+- Embedded the dashboard in every supported npm binary package.
+- Improved session continuity, conversation history controls, pagination, and
+  cost-field explanations.
+- Added registry-install smoke testing and checksummed release provenance.
 
 ## 0.1.0 - 2026-07-24
 

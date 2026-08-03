@@ -124,7 +124,7 @@ sensitive prompts or exposing either listener beyond loopback.
 
 ## Requirements
 
-- Node.js and npm for installation and the npm launcher.
+- Node.js 18 or newer and npm for installation and the npm launcher.
 - Provider credentials for the backends you enable.
 - No separate Bun, Docker, or UI installation.
 

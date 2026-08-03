@@ -7,8 +7,8 @@ connects Claude Code, and verifies that traffic is passing through Misceo.
 
 ## 1. Check the platform
 
-You need Node.js and npm. The installed platform executable already contains
-its runtime and the management UI.
+You need Node.js 18 or newer and npm. The installed platform executable already
+contains its runtime and the management UI.
 
 Published packages support macOS arm64/x64, Linux glibc arm64/x64, and Windows
 x64. Linux musl distributions are not currently listed as supported npm

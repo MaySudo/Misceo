@@ -7,7 +7,7 @@
 
 ## 1. 检查平台
 
-需要 Node.js 和 npm。安装后的平台可执行文件已经包含运行时和完整管理界面。
+需要 Node.js 18 或更高版本和 npm。安装后的平台可执行文件已经包含运行时和完整管理界面。
 
 当前已发布 macOS arm64/x64、Linux glibc arm64/x64 和 Windows x64 平台包。
 Linux musl 发行版暂未列入 npm 支持目标。
